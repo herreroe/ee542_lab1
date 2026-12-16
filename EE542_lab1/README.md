@@ -66,7 +66,3 @@ part3_sockets/
   client_run.txt
   server_run.txt
 ```
-
-## Author
-
-Isabel Herrero Estrada
